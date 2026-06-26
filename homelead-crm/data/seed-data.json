@@ -1,0 +1,696 @@
+{
+  "leads": [
+    {
+      "id": "lead_001",
+      "name": "Floyd Richards",
+      "phone": "(209) 555-0104",
+      "email": "floydrich@gmail.com",
+      "source": "Facebook",
+      "status": "Showing",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_001"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Inquired about 8480 Nowlin Rd",
+          "timestamp": "2026-06-23T14:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-23T14:00:00.000Z"
+    },
+    {
+      "id": "lead_002",
+      "name": "Alan Howard",
+      "phone": "(107) 293-0219",
+      "email": "ahoward@gmail.com",
+      "source": "Instagram",
+      "status": "Info",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_002"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Asked about 3890 Poplar Dr via Instagram DM",
+          "timestamp": "2026-06-23T13:44:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-23T13:44:00.000Z"
+    },
+    {
+      "id": "lead_003",
+      "name": "Lee Cooper",
+      "phone": "(843) 197-1930",
+      "email": "l.cooper@gmail.com",
+      "source": "TikTok",
+      "status": "Showing",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_001"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Missed call, asked about roof age on 8480 Nowlin Rd",
+          "timestamp": "2026-06-23T12:55:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-23T12:55:00.000Z"
+    },
+    {
+      "id": "lead_004",
+      "name": "Juanita Murphy",
+      "phone": "(129) 223-1487",
+      "email": "jmurphy@gmail.com",
+      "source": "Facebook",
+      "status": "Follow-up",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_003",
+        "prop_005"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Requested info on 335 E Sandy Lake Rd",
+          "timestamp": "2026-06-22T09:10:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-22T09:10:00.000Z"
+    },
+    {
+      "id": "lead_005",
+      "name": "Gloria Flores",
+      "phone": "(786) 412-9034",
+      "email": "gflores@gmail.com",
+      "source": "Instagram",
+      "status": "Info",
+      "interestType": "buyer",
+      "linkedProperties": [],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Asked if a listing is still available",
+          "timestamp": "2026-06-22T16:20:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-22T16:20:00.000Z"
+    },
+    {
+      "id": "lead_006",
+      "name": "Aubrey Fox",
+      "phone": "(305) 847-2291",
+      "email": "",
+      "source": "Missed Call",
+      "status": "New",
+      "interestType": "buyer",
+      "linkedProperties": [],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Missed call, no message left",
+          "timestamp": "2026-06-23T14:03:00.000Z"
+        }
+      ],
+      "createdAt": "2026-06-23T14:03:00.000Z"
+    },
+    {
+      "id": "lead_007",
+      "name": "Carla Jennings",
+      "phone": "(415) 555-2231",
+      "email": "carla.j@example.com",
+      "source": "Referral",
+      "status": "Closed",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_006"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Closed on referral from past client",
+          "timestamp": "2026-01-15T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "lead_008",
+      "name": "Derek Holt",
+      "phone": "(916) 555-7740",
+      "email": "derek.holt@example.com",
+      "source": "Instagram",
+      "status": "Closed",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_007"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Found listing via Instagram, closed",
+          "timestamp": "2026-02-20T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-02-12T10:00:00.000Z"
+    },
+    {
+      "id": "lead_009",
+      "name": "Monica Sanders",
+      "phone": "(510) 555-3392",
+      "email": "monica.s@example.com",
+      "source": "Facebook",
+      "status": "Closed",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_008"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Closed deal",
+          "timestamp": "2026-03-18T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-03-05T10:00:00.000Z"
+    },
+    {
+      "id": "lead_010",
+      "name": "Patrick Nguyen",
+      "phone": "(650) 555-9981",
+      "email": "p.nguyen@example.com",
+      "source": "Referral",
+      "status": "Closed",
+      "interestType": "buyer",
+      "linkedProperties": [
+        "prop_009"
+      ],
+      "notes": "",
+      "messages": [],
+      "activityLog": [
+        {
+          "type": "note",
+          "text": "Closed deal",
+          "timestamp": "2026-04-22T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-04-10T10:00:00.000Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop_001",
+      "address": "8480 Nowlin Rd, Cupertino NV",
+      "price": 1240000,
+      "status": "For sale",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2850,
+      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&q=80",
+      "linkedLeads": [
+        "lead_001",
+        "lead_003"
+      ],
+      "notes": "Roof replaced 2021, HVAC updated 2022.",
+      "createdAt": "2026-05-01T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "sent",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "not_started",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_002",
+      "address": "3890 Poplar Dr, Santa Clara MI",
+      "price": 890000,
+      "status": "For sale",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2100,
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80",
+      "linkedLeads": [
+        "lead_002"
+      ],
+      "notes": "Updated kitchen, pool.",
+      "createdAt": "2026-05-05T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "sent",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "not_started",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_003",
+      "address": "335 E Sandy Lake Rd, New Orleans GA",
+      "price": 675000,
+      "status": "Under contract",
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3200,
+      "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80",
+      "linkedLeads": [
+        "lead_004"
+      ],
+      "notes": "",
+      "createdAt": "2026-04-20T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "received",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "sent",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "not_started",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_004",
+      "address": "2235 Avondale Ave, Pasadena OK",
+      "price": 540000,
+      "status": "For sale",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1800,
+      "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80",
+      "linkedLeads": [],
+      "notes": "",
+      "createdAt": "2026-05-10T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "sent",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "not_started",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "not_started",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_005",
+      "address": "410 Birchwood Ct, Fremont CA",
+      "price": 715000,
+      "status": "Sold",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1950,
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+      "linkedLeads": [
+        "lead_004"
+      ],
+      "notes": "Closed last month.",
+      "createdAt": "2026-05-01T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "signed",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_006",
+      "address": "1820 Maple Grove Dr, Sacramento CA",
+      "price": 612000,
+      "status": "Sold",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2200,
+      "image": "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=600&q=80",
+      "linkedLeads": [
+        "lead_007"
+      ],
+      "notes": "",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "signed",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_007",
+      "address": "77 Ridgeview Ter, Roseville CA",
+      "price": 528000,
+      "status": "Sold",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1900,
+      "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=600&q=80",
+      "linkedLeads": [
+        "lead_008"
+      ],
+      "notes": "",
+      "createdAt": "2026-02-20T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "signed",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_008",
+      "address": "455 Crestline Ave, Berkeley CA",
+      "price": 980000,
+      "status": "Sold",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2600,
+      "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80",
+      "linkedLeads": [
+        "lead_009"
+      ],
+      "notes": "",
+      "createdAt": "2026-03-18T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "signed",
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "prop_009",
+      "address": "92 Oakhollow Way, Palo Alto CA",
+      "price": 1450000,
+      "status": "Sold",
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3400,
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80",
+      "linkedLeads": [
+        "lead_010"
+      ],
+      "notes": "",
+      "createdAt": "2026-04-22T10:00:00.000Z",
+      "documents": [
+        {
+          "id": "doc_disclosure",
+          "label": "Disclosure",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_inspection",
+          "label": "Inspection",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_offer",
+          "label": "Offer",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_appraisal",
+          "label": "Appraisal",
+          "status": "signed",
+          "custom": false
+        },
+        {
+          "id": "doc_closing",
+          "label": "Closing docs",
+          "status": "signed",
+          "custom": false
+        }
+      ]
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem_001",
+      "title": "Showing \u2014 8480 Nowlin Rd",
+      "linkedLeadId": "lead_001",
+      "linkedPropertyId": "prop_001",
+      "date": "2026-06-23T09:00:00.000Z",
+      "type": "showing",
+      "completed": false
+    },
+    {
+      "id": "rem_002",
+      "title": "Follow-up call \u2014 Juanita Murphy",
+      "linkedLeadId": "lead_004",
+      "linkedPropertyId": null,
+      "date": "2026-06-23T11:30:00.000Z",
+      "type": "call",
+      "completed": false
+    },
+    {
+      "id": "rem_003",
+      "title": "Contract review \u2014 Lee Cooper",
+      "linkedLeadId": "lead_003",
+      "linkedPropertyId": "prop_001",
+      "date": "2026-06-23T14:00:00.000Z",
+      "type": "contract",
+      "completed": false
+    },
+    {
+      "id": "rem_004",
+      "title": "Open house prep \u2014 3890 Poplar Dr",
+      "linkedLeadId": null,
+      "linkedPropertyId": "prop_002",
+      "date": "2026-06-23T16:30:00.000Z",
+      "type": "event",
+      "completed": false
+    },
+    {
+      "id": "rem_005",
+      "title": "Bot follow-up \u2014 Alan Howard",
+      "linkedLeadId": "lead_002",
+      "linkedPropertyId": "prop_002",
+      "date": "2026-06-24T09:00:00.000Z",
+      "type": "bot_followup",
+      "completed": false
+    }
+  ],
+  "goals": {
+    "monthlyRevenueGoal": 35000,
+    "commissionRate": 0.03
+  }
+}

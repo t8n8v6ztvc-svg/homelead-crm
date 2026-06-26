@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeLead CRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="crm">
+
+  <!-- ===== SIDEBAR ===== -->
+  <div class="sb">
+    <div class="sb-logo">
+      <div class="sb-logo-mark">
+        <div class="sb-logo-icon">HL</div>
+        <div>
+          <div class="sb-logo-text">HomeLead</div>
+          <div class="sb-logo-sub">Real estate CRM</div>
+        </div>
+      </div>
+    </div>
+    <div class="sb-nav">
+      <div class="sb-section">Main</div>
+      <button class="nb active" onclick="nav('dashboard', this)">
+        <i class="ti ti-layout-dashboard"></i><span>Dashboard</span>
+      </button>
+      <button class="nb" onclick="nav('revenue', this)">
+        <i class="ti ti-chart-bar"></i><span>Revenue</span>
+      </button>
+
+      <div class="sb-section">Workspace</div>
+      <button class="nb" onclick="nav('calendar', this)">
+        <i class="ti ti-calendar"></i><span>Calendar</span>
+      </button>
+      <button class="nb" onclick="nav('properties', this)">
+        <i class="ti ti-building-estate"></i><span>Properties</span>
+      </button>
+      <button class="nb" onclick="nav('clients', this)">
+        <i class="ti ti-users"></i><span>Clients</span>
+      </button>
+      <button class="nb" onclick="nav('messages', this)">
+        <i class="ti ti-message-chatbot"></i><span>Messages</span>
+        <span class="nb-badge">12</span>
+      </button>
+      <button class="nb" onclick="nav('botdemo', this)">
+        <i class="ti ti-robot"></i><span>Bot demo</span>
+        <span class="nb-badge green">Live</span>
+      </button>
+
+      <div class="sb-section">Account</div>
+      <button class="nb" onclick="nav('contacts', this)">
+        <i class="ti ti-users"></i><span>Contacts</span>
+      </button>
+      <button class="nb" onclick="nav('settings', this)">
+        <i class="ti ti-settings"></i><span>Settings</span>
+      </button>
+    </div>
+    <div class="sb-user">
+      <div class="sb-av">MR</div>
+      <div>
+        <div class="sb-uname">Morris Russell</div>
+        <div class="sb-urole">Lead agent</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN ===== -->
+  <div class="main">
+    <div class="topbar">
+      <div class="tb-title" id="pg-title">Dashboard</div>
+      <div class="tb-search">
+        <i class="ti ti-search"></i>
+        <input type="text" placeholder="Search leads, properties…">
+      </div>
+      <button class="tb-icon-btn"><i class="ti ti-bell"></i></button>
+      <button class="btn btn-primary" onclick="openModal()">
+        <i class="ti ti-plus"></i> Add lead
+      </button>
+    </div>
+
+    <div class="content">
+
+      <!-- ===== DASHBOARD ===== -->
+      <div class="page active" id="page-dashboard">
+        <div class="g4" style="margin-bottom:16px;">
+          <div class="card">
+            <div class="metric-lbl">Active listings</div>
+            <div class="metric-val">24</div>
+            <div class="metric-delta delta-up"><i class="ti ti-arrow-up-right"></i> +3 this week</div>
+          </div>
+          <div class="card">
+            <div class="metric-lbl">New requests</div>
+            <div class="metric-val">14</div>
+            <div class="metric-delta delta-up"><i class="ti ti-arrow-up-right"></i> +6 vs last week</div>
+          </div>
+          <div class="card">
+            <div class="metric-lbl">Deals closing</div>
+            <div class="metric-val">3</div>
+            <div class="metric-delta delta-up"><i class="ti ti-arrow-up-right"></i> $1.2M pipeline</div>
+          </div>
+          <div class="card">
+            <div class="metric-lbl">Bot response rate</div>
+            <div class="metric-val">94%</div>
+            <div class="metric-delta delta-up"><i class="ti ti-arrow-up-right"></i> 8 handled today</div>
+          </div>
+        </div>
+        <div class="g2">
+          <div class="card">
+            <div class="card-title">Recent requests</div>
+            <div id="recent-leads">
+              <div class="lead-row">
+                <div class="av" style="background:#eff6ff;color:#1d4ed8;">FR</div>
+                <div class="lead-info"><div class="lead-name">Floyd Richards</div><div class="lead-sub">8480 Nowlin Rd, Cupertino NV</div></div>
+                <span class="tag tag-blue">Showing</span>
+              </div>
+              <div class="lead-row">
+                <div class="av" style="background:#f0fdf4;color:#15803d;">AH</div>
+                <div class="lead-info"><div class="lead-name">Alan Howard</div><div class="lead-sub">3890 Poplar Dr, Santa Clara MI</div></div>
+                <span class="tag tag-slate">Info</span>
+              </div>
+              <div class="lead-row">
+                <div class="av" style="background:#fffbeb;color:#b45309;">LC</div>
+                <div class="lead-info"><div class="lead-name">Lee Cooper</div><div class="lead-sub">2727 Lakeshore Rd, Nampa TN</div></div>
+                <span class="tag tag-blue">Showing</span>
+              </div>
+              <div class="lead-row">
+                <div class="av" style="background:#fef2f2;color:#b91c1c;">JM</div>
+                <div class="lead-info"><div class="lead-name">Juanita Murphy</div><div class="lead-sub">335 E Sandy Lake Rd, New Orleans</div></div>
+                <span class="tag tag-slate">Info</span>
+              </div>
+              <div class="lead-row">
+                <div class="av" style="background:#f5f3ff;color:#6d28d9;">GF</div>
+                <div class="lead-info"><div class="lead-name">Gloria Flores</div><div class="lead-sub">9207 Lakeshore Rd, Rhode Island</div></div>
+                <span class="tag tag-slate">Info</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">Deal pipeline</div>
+            <div class="pipe-row"><div class="pipe-lbl">New inquiry</div><div class="pipe-bg"><div class="pipe-fill" style="width:100%"></div></div><div class="pipe-ct">14</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">Showing scheduled</div><div class="pipe-bg"><div class="pipe-fill" style="width:71%"></div></div><div class="pipe-ct">10</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">Offer made</div><div class="pipe-bg"><div class="pipe-fill" style="width:43%"></div></div><div class="pipe-ct">6</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">Under contract</div><div class="pipe-bg"><div class="pipe-fill" style="width:21%"></div></div><div class="pipe-ct">3</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">Closed</div><div class="pipe-bg"><div class="pipe-fill" style="width:14%"></div></div><div class="pipe-ct">2</div></div>
+            <div class="divider"></div>
+            <div class="card-title">Lead sources</div>
+            <div class="pipe-row"><div class="pipe-lbl">Instagram</div><div class="pipe-bg"><div class="pipe-fill" style="width:72%;background:#e1306c;"></div></div><div class="pipe-ct" style="width:32px;">72%</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">Facebook</div><div class="pipe-bg"><div class="pipe-fill" style="width:18%;background:#1877f2;"></div></div><div class="pipe-ct" style="width:32px;">18%</div></div>
+            <div class="pipe-row"><div class="pipe-lbl">TikTok</div><div class="pipe-bg"><div class="pipe-fill" style="width:10%;background:#010101;"></div></div><div class="pipe-ct" style="width:32px;">10%</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== REVENUE ===== -->
+      <div class="page" id="page-revenue">
+        <div class="g3" style="margin-bottom:16px;">
+          <div class="card" style="border-top:3px solid #2563eb;border-radius:0 0 10px 10px;">
+            <div class="metric-lbl">Forecasted revenue</div>
+            <div class="metric-val" style="font-size:22px;" id="rev-forecasted">$0</div>
+            <div class="metric-delta delta-up" id="rev-forecasted-delta">Won + under contract</div>
+          </div>
+          <div class="card" style="border-top:3px solid #2563eb;border-radius:0 0 10px 10px;">
+            <div class="metric-lbl">Won deals value</div>
+            <div class="metric-val" style="font-size:22px;" id="rev-won">$0</div>
+            <div class="metric-delta delta-up" id="rev-won-delta">0 deals closed</div>
+          </div>
+          <div class="card" style="border-top:3px solid #2563eb;border-radius:0 0 10px 10px;">
+            <div class="metric-lbl">Avg. commission</div>
+            <div class="metric-val" style="font-size:22px;" id="rev-avg">$0</div>
+            <div class="metric-delta delta-up" id="rev-avg-delta">per closed deal</div>
+          </div>
+        </div>
+        <div class="card" style="margin-bottom:16px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+            <div class="card-title" style="margin-bottom:0;">Revenue by month</div>
+            <div style="display:flex;gap:14px;font-size:11px;color:#64748b;">
+              <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#2563eb;display:inline-block;"></span>Revenue</span>
+              <span style="display:flex;align-items:center;gap:4px;"><span style="width:14px;height:2px;border-top:2px dashed #94a3b8;display:inline-block;"></span>Goal</span>
+            </div>
+          </div>
+          <div style="position:relative;width:100%;height:200px;">
+            <canvas id="revChart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Revenue by lead source</div>
+          <div class="g4" id="rev-by-source">
+            <div style="color:#94a3b8;font-size:12.5px;padding:14px;grid-column:1/-1;">Loading…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CALENDAR ===== -->
+      <div class="page" id="page-calendar">
+        <div class="cal-layout">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="mini-cal">
+              <div class="cal-nav">
+                <button class="cal-arr" onclick="shiftCalendarMonth(-1)">‹</button>
+                <span class="cal-month-lbl" id="cal-month-lbl">June 2026</span>
+                <button class="cal-arr" onclick="shiftCalendarMonth(1)">›</button>
+              </div>
+              <div class="cal-grid" id="cal-grid">
+                <div class="cdh">Su</div><div class="cdh">Mo</div><div class="cdh">Tu</div>
+                <div class="cdh">We</div><div class="cdh">Th</div><div class="cdh">Fr</div><div class="cdh">Sa</div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-title">Add reminder</div>
+              <label class="form-label">Title</label>
+              <input class="form-input" id="rem-input" placeholder="e.g. Call Floyd at 2pm…" style="margin-bottom:10px;">
+              <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="addReminder()">
+                <i class="ti ti-plus"></i> Add reminder
+              </button>
+            </div>
+          </div>
+          <div class="card" style="overflow-y:auto;">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+              <div class="card-title" id="reminder-list-title" style="margin-bottom:0;">Today</div>
+              <div style="display:flex;align-items:center;gap:6px;">
+                <button class="cal-arr" onclick="shiftReminderListDay(-1)" title="Previous day">‹</button>
+                <button class="btn" id="reminder-today-btn" style="font-size:10.5px;padding:5px 10px;" onclick="jumpReminderListToToday()">Today</button>
+                <button class="cal-arr" onclick="shiftReminderListDay(1)" title="Next day">›</button>
+              </div>
+            </div>
+            <div id="reminder-list">
+              <div class="rem-item">
+                <div class="rem-time">9:00 AM</div>
+                <div class="rem-dot" style="background:#2563eb;"></div>
+                <div><div class="rem-title">Showing — 8480 Nowlin Rd</div><div class="rem-sub">Floyd Richards · 45 min</div><span class="tag tag-blue" style="margin-top:5px;display:inline-flex;">Showing</span></div>
+              </div>
+              <div class="rem-item">
+                <div class="rem-time">11:30 AM</div>
+                <div class="rem-dot" style="background:#7c3aed;"></div>
+                <div><div class="rem-title">Follow-up call — Juanita Murphy</div><div class="rem-sub">(129) 223-1487 · New inquiry</div><span class="tag tag-purple" style="margin-top:5px;display:inline-flex;">Call</span></div>
+              </div>
+              <div class="rem-item">
+                <div class="rem-time">2:00 PM</div>
+                <div class="rem-dot" style="background:#059669;"></div>
+                <div><div class="rem-title">Contract review — Lee Cooper</div><div class="rem-sub">2727 Lakeshore Rd · Offer stage</div><span class="tag tag-green" style="margin-top:5px;display:inline-flex;">Contract</span></div>
+              </div>
+              <div class="rem-item">
+                <div class="rem-time">4:30 PM</div>
+                <div class="rem-dot" style="background:#dc2626;"></div>
+                <div><div class="rem-title">Open house prep — 3890 Poplar Dr</div><div class="rem-sub">Photography session · Santa Clara</div><span class="tag tag-red" style="margin-top:5px;display:inline-flex;">Event</span></div>
+              </div>
+              <div class="rem-item">
+                <div class="rem-time">Tomorrow</div>
+                <div class="rem-dot" style="background:#94a3b8;"></div>
+                <div><div class="rem-title">Bot follow-up — Alan Howard</div><div class="rem-sub">Awaiting response · Facebook lead</div><span class="tag tag-blue" style="margin-top:5px;display:inline-flex;">Bot active</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PROPERTIES ===== -->
+      <div class="page" id="page-properties">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div style="font-size:13px;color:#64748b;font-weight:500;">24 active listings</div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn"><i class="ti ti-adjustments-horizontal"></i> Filter</button>
+            <button class="btn btn-primary" onclick="openPropertyModal()"><i class="ti ti-plus"></i> Add property</button>
+          </div>
+        </div>
+        <div class="prop-grid">
+          <div class="prop-card">
+            <img class="prop-img" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&q=80" alt="8480 Nowlin Rd">
+            <div class="prop-body">
+              <div class="prop-addr">8480 Nowlin Rd, Cupertino NV</div>
+              <div class="prop-price">$1,240,000</div>
+              <div class="prop-meta">
+                <span class="tag tag-green">For sale</span>
+                <span class="tag tag-slate">4 bed · 3 bath</span>
+                <span class="tag tag-slate">2,850 sqft</span>
+              </div>
+              <div class="clients-lbl">Interested clients</div>
+              <div class="client-row">
+                <div class="cav" style="background:#eff6ff;color:#1d4ed8;">FR</div>
+                <div><div class="cname">Floyd Richards</div><div class="csub">Showing · Feb 26</div></div>
+              </div>
+              <div class="client-row">
+                <div class="cav" style="background:#fffbeb;color:#b45309;">LC</div>
+                <div><div class="cname">Lee Cooper</div><div class="csub">Showing req · Feb 21</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="prop-card">
+            <img class="prop-img" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="3890 Poplar Dr">
+            <div class="prop-body">
+              <div class="prop-addr">3890 Poplar Dr, Santa Clara MI</div>
+              <div class="prop-price">$890,000</div>
+              <div class="prop-meta">
+                <span class="tag tag-green">For sale</span>
+                <span class="tag tag-slate">3 bed · 2 bath</span>
+                <span class="tag tag-slate">2,100 sqft</span>
+              </div>
+              <div class="clients-lbl">Interested clients</div>
+              <div class="client-row">
+                <div class="cav" style="background:#f0fdf4;color:#15803d;">AH</div>
+                <div><div class="cname">Alan Howard</div><div class="csub">Info request · Feb 24</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="prop-card">
+            <img class="prop-img" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80" alt="335 Sandy Lake Rd">
+            <div class="prop-body">
+              <div class="prop-addr">335 E Sandy Lake Rd, New Orleans GA</div>
+              <div class="prop-price">$675,000</div>
+              <div class="prop-meta">
+                <span class="tag tag-amber">Under contract</span>
+                <span class="tag tag-slate">5 bed · 4 bath</span>
+              </div>
+              <div class="clients-lbl">Interested clients</div>
+              <div class="client-row">
+                <div class="cav" style="background:#fef2f2;color:#b91c1c;">JM</div>
+                <div><div class="cname">Juanita Murphy</div><div class="csub">Info request · Feb 20</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="prop-card">
+            <img class="prop-img" src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80" alt="2235 Avondale Ave">
+            <div class="prop-body">
+              <div class="prop-addr">2235 Avondale Ave, Pasadena OK</div>
+              <div class="prop-price">$540,000</div>
+              <div class="prop-meta">
+                <span class="tag tag-green">For sale</span>
+                <span class="tag tag-slate">3 bed · 2 bath</span>
+                <span class="tag tag-slate">1,800 sqft</span>
+              </div>
+              <div class="clients-lbl">Interested clients</div>
+              <div class="client-row">
+                <div class="cav" style="background:#f5f3ff;color:#6d28d9;">AB</div>
+                <div><div class="cname">Arlene Black</div><div class="csub">Info request · Feb 19</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CLIENTS ===== -->
+      <div class="page" id="page-clients">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div style="font-size:13px;color:#64748b;font-weight:500;" id="clients-count-lbl">Loading clients…</div>
+          <div style="display:flex;gap:8px;">
+            <select class="form-input" id="clients-status-filter" style="margin-bottom:0;width:160px;" onchange="loadClients()">
+              <option value="">All statuses</option>
+              <option value="New">New</option>
+              <option value="Info">Info</option>
+              <option value="Showing">Showing</option>
+              <option value="Follow-up">Follow-up</option>
+              <option value="Needs callback">Needs callback</option>
+              <option value="Needs review">Needs review</option>
+              <option value="Not interested">Not interested</option>
+              <option value="Closed">Closed</option>
+            </select>
+            <button class="btn btn-primary" onclick="openModal()"><i class="ti ti-plus"></i> Add client</button>
+          </div>
+        </div>
+        <div class="prop-grid" id="clients-grid">
+          <div style="color:#94a3b8;font-size:13px;padding:20px;">Loading…</div>
+        </div>
+      </div>
+
+      <!-- ===== MESSAGES ===== -->
+      <div class="page" id="page-messages">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+          <div>
+            <div style="font-size:15px;font-weight:700;color:#0f172a;">
+              Messages <span class="bot-pill">Bot active</span>
+            </div>
+            <div style="font-size:11px;color:#64748b;margin-top:3px;">
+              AI auto-responds to missed calls &amp; DMs within 30 seconds
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:12px;color:#64748b;font-weight:500;">Bot</span>
+            <button class="toggle on" id="bot-toggle" onclick="toggleBot()"></button>
+            <span style="font-size:12px;color:#059669;font-weight:600;" id="bot-status-lbl">Active</span>
+          </div>
+        </div>
+        <div class="plat-tabs">
+          <button class="pt active" onclick="switchPlatform(this)">
+            <i class="ti ti-message-dots"></i> All
+            <span style="font-size:10px;background:rgba(255,255,255,0.25);padding:1px 6px;border-radius:8px;margin-left:2px;">12</span>
+          </button>
+          <button class="pt" onclick="switchPlatform(this)"><i class="ti ti-brand-facebook"></i> Facebook</button>
+          <button class="pt" onclick="switchPlatform(this)"><i class="ti ti-brand-tiktok"></i> TikTok</button>
+          <button class="pt" onclick="switchPlatform(this)"><i class="ti ti-brand-instagram"></i> Instagram</button>
+        </div>
+        <div class="msg-layout">
+          <div class="conv-list">
+            <div style="color:#94a3b8;font-size:12.5px;padding:16px;">Loading conversations…</div>
+          </div>
+          <div class="chat-pane">
+            <div class="chat-hdr">
+              <div class="av" id="chat-av" style="background:#eff6ff;color:#1d4ed8;width:36px;height:36px;font-size:12px;">FR</div>
+              <div style="flex:1;">
+                <div class="chat-hdr-name" id="chat-name">Floyd Richards</div>
+                <div class="chat-hdr-sub" id="chat-sub">
+                  <i class="ti ti-brand-facebook" style="font-size:11px;"></i>
+                  Facebook · (209) 555-0104
+                  <span class="bot-pill">Bot handling</span>
+                </div>
+              </div>
+              <button class="btn" style="font-size:11px;padding:6px 12px;" onclick="contactLead(activeConvLeadId)" id="chat-contact-btn">
+                <i class="ti ti-send"></i> Send inquiry
+              </button>
+              <button class="btn" style="font-size:11px;padding:6px 12px;" onclick="simulateMissedCall(activeConvLeadId)">
+                <i class="ti ti-phone-x"></i> Missed call
+              </button>
+              <button class="btn" style="font-size:11px;padding:6px 12px;" onclick="takeOver()">
+                <i class="ti ti-user-check"></i> Take over
+              </button>
+            </div>
+            <div class="chat-msgs" id="chat-msgs"></div>
+            <div class="chat-inp">
+              <input type="text" id="chat-input" placeholder="Override bot & type a message…"
+                onkeydown="if(event.key==='Enter') sendMsg()">
+              <button class="send-btn" onclick="sendMsg()"><i class="ti ti-send"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== BOT DEMO ===== -->
+      <div class="page" id="page-botdemo">
+        <div class="card" style="margin-bottom:14px;">
+          <div style="font-size:15px;font-weight:700;color:#0f172a;margin-bottom:4px;">Live bot demo</div>
+          <div style="font-size:12px;color:#64748b;margin-bottom:18px;">
+            Pick a scenario and type as the lead — watch the AI respond in real-time, exactly how it would for your client.
+          </div>
+          <div class="scenario-grid">
+            <button class="scenario-btn active" onclick="loadScenario('missed-call', this)">
+              <div class="sc-icon"><i class="ti ti-phone-off" style="font-size:22px;color:#dc2626;"></i></div>
+              <div class="sc-title">Missed call</div>
+              <div class="sc-sub">Bot texts back automatically after a missed call</div>
+            </button>
+            <button class="scenario-btn" onclick="loadScenario('instagram', this)">
+              <div class="sc-icon"><i class="ti ti-brand-instagram" style="font-size:22px;color:#e1306c;"></i></div>
+              <div class="sc-title">Instagram DM</div>
+              <div class="sc-sub">Lead DMs about a listing from social media</div>
+            </button>
+            <button class="scenario-btn" onclick="loadScenario('showing', this)">
+              <div class="sc-icon"><i class="ti ti-calendar-check" style="font-size:22px;color:#2563eb;"></i></div>
+              <div class="sc-title">Book a showing</div>
+              <div class="sc-sub">Bot schedules a property tour automatically</div>
+            </button>
+          </div>
+          <div id="missed-call-banner" class="missed-call-banner">
+            <i class="ti ti-phone-missed"></i>
+            <div>
+              <div class="mc-title">Missed call from (305) 847-2291 — Unknown caller</div>
+              <div class="mc-sub">Received today at 10:03 AM · Bot auto-responded within 12 seconds</div>
+            </div>
+            <span class="tag tag-red">Missed</span>
+          </div>
+          <div class="demo-chat-wrap">
+            <div class="demo-chat-hdr">
+              <i class="ti ti-robot" style="font-size:15px;color:#60a5fa;"></i>
+              <span id="demo-hdr-name">Bot → (305) 847-2291 — SMS</span>
+              <div class="demo-live">
+                <span style="width:6px;height:6px;background:#4ade80;border-radius:50%;display:inline-block;"></span> Live
+              </div>
+            </div>
+            <div class="demo-msgs" id="demo-msgs"></div>
+            <div class="demo-actions">
+              <input type="text" id="demo-input" placeholder="Type as the lead and press Enter…"
+                onkeydown="if(event.key==='Enter') demoReply()">
+              <button class="btn btn-primary" onclick="demoReply()"><i class="ti ti-send"></i> Send as lead</button>
+              <button class="btn" onclick="restartDemo()"><i class="ti ti-refresh"></i> Restart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CONTACTS ===== -->
+      <div class="page" id="page-contacts">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div style="font-size:13px;color:#64748b;font-weight:500;">All contacts</div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn"><i class="ti ti-download"></i> Export</button>
+            <button class="btn btn-primary" onclick="openModal()"><i class="ti ti-plus"></i> Add contact</button>
+          </div>
+        </div>
+        <div class="card">
+          <table class="contacts-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Last contact</th>
+              </tr>
+            </thead>
+            <tbody id="contacts-tbody">
+              <tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:24px;">Loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ===== SETTINGS ===== -->
+      <div class="page" id="page-settings">
+        <div class="settings-section">
+          <h3>Profile</h3>
+          <p class="ss-desc">Your agent profile and contact information.</p>
+          <div class="form-grid">
+            <div><label class="form-label">First name</label><input class="form-input" value="Morris"></div>
+            <div><label class="form-label">Last name</label><input class="form-input" value="Russell"></div>
+          </div>
+          <div class="form-grid">
+            <div><label class="form-label">Email</label><input class="form-input" value="morris@homelead.com"></div>
+            <div><label class="form-label">Phone</label><input class="form-input" value="(305) 555-0182"></div>
+          </div>
+          <button class="btn btn-primary" onclick="toast('Profile saved')">Save changes</button>
+        </div>
+
+        <div class="settings-section">
+          <h3>Bot automation</h3>
+          <p class="ss-desc">Configure how the AI handles missed calls and social media messages.</p>
+          <div class="setting-row">
+            <div><div class="setting-lbl">Missed call SMS</div><div class="setting-sub">Text leads automatically within 30 sec of a missed call</div></div>
+            <button class="toggle on" onclick="toggleSetting(this)"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-lbl">Facebook DM bot</div><div class="setting-sub">Auto-respond to Facebook Messenger leads</div></div>
+            <button class="toggle on" onclick="toggleSetting(this)"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-lbl">Instagram DM bot</div><div class="setting-sub">Auto-respond to Instagram Direct leads</div></div>
+            <button class="toggle on" onclick="toggleSetting(this)"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-lbl">TikTok DM bot</div><div class="setting-sub">Auto-respond to TikTok message leads</div></div>
+            <button class="toggle off" onclick="toggleSetting(this)"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-lbl">Auto-schedule showings</div><div class="setting-sub">Allow bot to book showings without manual approval</div></div>
+            <button class="toggle on" onclick="toggleSetting(this)"></button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Bot message templates</h3>
+          <p class="ss-desc">Customize the first message the bot sends to new leads.</p>
+          <label class="form-label">Missed call response</label>
+          <textarea class="form-input" rows="3" style="margin-bottom:12px;">Hi {name}! I just missed your call — I'm with a client right now. Are you interested in one of our listings? I can help schedule a showing or answer any questions!</textarea>
+          <label class="form-label">New DM response</label>
+          <textarea class="form-input" rows="3" style="margin-bottom:16px;">Hey {name}! Thanks for reaching out. I'd love to help you find your perfect home. Which property are you interested in, or would you like to see what's available in your budget?</textarea>
+          <button class="btn btn-primary" onclick="toast('Templates saved')">Save templates</button>
+        </div>
+
+        <div class="settings-section" style="border-color:#fecaca;">
+          <h3 style="color:#b91c1c;">Demo controls</h3>
+          <p class="ss-desc">Wipe everything you've added and restore the original demo data — clients, properties, reminders, and revenue all reset to how they started.</p>
+          <button class="btn" style="border-color:#fecaca;color:#b91c1c;" onclick="confirmResetDemo()">
+            <i class="ti ti-refresh"></i> Reset demo data
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /content -->
+  </div><!-- /main -->
+</div><!-- /crm -->
+
+<!-- ===== ADD LEAD MODAL ===== -->
+<div class="modal-overlay" id="add-lead-modal" onclick="if(event.target===this) closeModal()">
+  <div class="modal">
+    <div class="modal-title">Add new lead</div>
+    <div class="modal-sub">The bot will automatically follow up within 30 seconds.</div>
+    <div class="form-grid">
+      <div><label class="form-label">Full name *</label><input class="form-input" id="lead-name" placeholder="e.g. John Smith"></div>
+      <div><label class="form-label">Phone *</label><input class="form-input" id="lead-phone" placeholder="(305) 555-0000"></div>
+    </div>
+    <div><label class="form-label">Email</label><input class="form-input" id="lead-email" placeholder="john@example.com" style="margin-bottom:12px;"></div>
+    <div>
+      <label class="form-label">Source</label>
+      <select class="form-input" id="lead-source" style="margin-bottom:0;">
+        <option>Facebook</option>
+        <option>Instagram</option>
+        <option>TikTok</option>
+        <option>Missed Call</option>
+        <option>Referral</option>
+        <option>Website</option>
+      </select>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="submitLead()"><i class="ti ti-plus"></i> Add lead</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ADD PROPERTY MODAL ===== -->
+<div class="modal-overlay" id="add-property-modal" onclick="if(event.target===this) closePropertyModal()">
+  <div class="modal">
+    <div class="modal-title">Add new property</div>
+    <div class="modal-sub">New listings show up immediately on the Properties page.</div>
+    <div><label class="form-label">Address *</label><input class="form-input" id="prop-address" placeholder="e.g. 123 Main St, Springfield CA" style="margin-bottom:12px;"></div>
+    <div class="form-grid">
+      <div><label class="form-label">Price *</label><input class="form-input" id="prop-price" type="number" placeholder="750000"></div>
+      <div><label class="form-label">Status</label>
+        <select class="form-input" id="prop-status">
+          <option>For sale</option>
+          <option>Under contract</option>
+          <option>Sold</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-grid">
+      <div><label class="form-label">Beds</label><input class="form-input" id="prop-beds" type="number" placeholder="3"></div>
+      <div><label class="form-label">Baths</label><input class="form-input" id="prop-baths" type="number" placeholder="2"></div>
+    </div>
+    <div><label class="form-label">Square feet</label><input class="form-input" id="prop-sqft" type="number" placeholder="2000" style="margin-bottom:12px;"></div>
+    <div><label class="form-label">Photo URL</label><input class="form-input" id="prop-image" placeholder="https://..." style="margin-bottom:0;"></div>
+    <div class="modal-footer">
+      <button class="btn" onclick="closePropertyModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="submitProperty()"><i class="ti ti-plus"></i> Add property</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== DAY DETAIL MODAL ===== -->
+<div class="modal-overlay" id="day-detail-modal" onclick="if(event.target===this) closeDayDetailModal()">
+  <div class="modal">
+    <div class="modal-title" id="day-detail-title">June 23, 2026</div>
+    <div class="modal-sub" id="day-detail-sub">What's scheduled this day</div>
+    <div id="day-detail-list" style="max-height:320px;overflow-y:auto;"></div>
+    <div class="modal-footer">
+      <button class="btn" onclick="closeDayDetailModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CLIENT DETAIL MODAL ===== -->
+<div class="modal-overlay" id="client-detail-modal" onclick="if(event.target===this) closeClientDetailModal()">
+  <div class="modal" style="max-width:480px;">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:4px;">
+      <div class="av" id="cd-avatar" style="width:40px;height:40px;font-size:14px;flex-shrink:0;"></div>
+      <div>
+        <div class="modal-title" id="cd-name" style="margin-bottom:2px;">Client name</div>
+        <div class="modal-sub" id="cd-meta" style="margin-bottom:0;">Phone · Email</div>
+      </div>
+    </div>
+
+    <div style="margin:16px 0;">
+      <label class="form-label">Status</label>
+      <select class="form-input" id="cd-status-select" style="margin-bottom:0;" onchange="updateClientStatus()">
+        <option value="New">New</option>
+        <option value="Info">Info</option>
+        <option value="Showing">Showing</option>
+        <option value="Follow-up">Follow-up</option>
+        <option value="Needs callback">Needs callback</option>
+        <option value="Needs review">Needs review</option>
+        <option value="Not interested">Not interested</option>
+        <option value="Closed">Closed</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:16px;">
+      <label class="form-label">Linked properties</label>
+      <div id="cd-properties" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+
+    <div style="margin-bottom:16px;">
+      <label class="form-label">Notes</label>
+      <textarea class="form-input" id="cd-notes" rows="2" style="margin-bottom:6px;"></textarea>
+      <button class="btn" style="font-size:11px;padding:6px 12px;" onclick="saveClientNotes()">Save notes</button>
+    </div>
+
+    <div>
+      <label class="form-label">Activity</label>
+      <div id="cd-activity" style="max-height:140px;overflow-y:auto;font-size:11.5px;color:#64748b;"></div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn" onclick="closeClientDetailModal()">Close</button>
+      <button class="btn btn-primary" onclick="closeClientDetailModal(); nav('messages', document.querySelector('[onclick*=messages]')); setTimeout(()=>openMessagesThread(activeClientDetailId), 50);">
+        <i class="ti ti-message-chatbot"></i> Open in Messages
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast">
+  <i class="ti ti-circle-check"></i>
+  <span></span>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
